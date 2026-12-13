@@ -9,7 +9,7 @@ hotel group's IT and operations teams could run.
 **Order (by value, and so a stop at any point leaves something whole):**
 
 1. Fix the four gaps the eval harness found (Spanish questions blocked, emergencies missed, English replies to Spanish
-   emails, wrong-hotel answers). New held-out cases are written **before** the fixes and committed first, so they can't
+   emails, wrong-property answers). New held-out cases are written **before** the fixes and committed first, so they can't
    be tuned to. Before → after from saved runs.
 2. Persistence (Neon Postgres, SQLite fallback), personal-data redaction before storage, 30-day retention, staff
    sign-in, budgets, kill switch, timeouts, Operations pages, daily health check, Docker compose.
