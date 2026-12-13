@@ -55,7 +55,7 @@ LEAD, GAP = 0.4, 0.35
 CAPTIONS = {
     "spanish": "Spanish question → Spanish answer, cited (was blocked before the model).",
     "safety": "Emergency in other words → safety message at once, no model call.",
-    "agent": "Wrong inbox (E12) → booking looked up first → the right hotel's policy.",
+    "agent": "Wrong property (E12) → booking looked up first → the right hotel's policy.",
     "ops": "Operations page (local run, test password): budgets, cost, latency.",
     "handoff": "Handoff package: runbooks, SLOs, guides, daily health check.",
 }

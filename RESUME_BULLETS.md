@@ -6,8 +6,8 @@ Measured numbers only, from saved runs in [eval-harness](https://github.com/vams
 ## Two bullets
 
 - **Hardened two live LLM apps (a RAG assistant and a tool-using agent) for production**, fixing four gaps found by
-  held-out evals with cases written before each fix: held-out answer accuracy 67% → 85% and new cases 62% → 100%
-  (Spanish questions, emergency escalation), wrong-hotel replies 0/6 → 6/6; added a Postgres request log with personal
+  held-out evals with cases written before each fix: answer accuracy on the 13 held-out questions 67% → 85% (Spanish subset 3/9 → 9/9) and
+  on 8 new cases (Spanish, emergency escalation) 62% → 100%, wrong-property emails answered for the right hotel 0/6 → 6/6; added a Postgres request log with personal
   data redacted before storage and 30-day retention, a staff role, a kill switch, and p95 latency and cost budgets
   gated in CI (p95 2.9 s, $0.18 per 1,000 questions).
 - **Delivered a client handoff package** for three AI systems: architecture with data flows and secret handling,

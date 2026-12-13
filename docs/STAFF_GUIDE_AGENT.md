@@ -27,7 +27,7 @@ You review everything and **Approve**, **Edit then approve**, or **Reject**.
 
 ## Things it does on purpose
 
-- **Wrong hotel's inbox:** if a guest's booking is at the other property, the reply answers for the property they are
+- **Wrong property:** if a guest's booking is at the other property, the reply answers for the property they are
   actually staying at and says so.
 - **Spanish emails** get a Spanish reply. If the draft comes back in the wrong language it is sent back once for a
   rewrite; if it is still wrong, the checks show it so you can fix it.
