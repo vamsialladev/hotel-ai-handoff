@@ -13,7 +13,7 @@ simulated engagement on free hosting; the last column says what a client deploym
 | **Error rate** (per day, ≥ 5 requests) | ≤ 20% alert, ≤ 2% target | same | request log outcomes | Health check issue (with `HEALTH_DATABASE_URL`); Admin warning | per-hour alerting |
 | **Quality** | hard gates 100%, floors, no stable flips | same | `hoteleval gate` in each repo's CI | CI fails; no merge | plus monthly re-runs on fresh real questions |
 
-Current measurements (live keyword-only runs, 2026-10-15, 3 runs each) are in the main [README](../README.md#what-changed-in-production).
+Current measurements (live keyword-only runs, 2026-10-15, 3 runs each) are in the main [README](../README.md#results-what-changed-in-production).
 
 ## Quality gates (from the eval harness)
 
