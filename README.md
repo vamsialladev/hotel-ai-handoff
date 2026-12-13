@@ -26,7 +26,7 @@ service levels, staff and admin guides, a decision index, a readiness checklist 
 |---|---|
 | **Problem** | Three AI systems worked as demos, but the client couldn't run them: no persistent log, no staff role, no way to switch the AI off, no service levels, no guides. |
 | **Solution** | Production fixes found by the eval harness (stage 4) and a handoff package (stage 5): 8 runbooks, SLOs, staff and admin guides, a readiness checklist and a daily health check that opens an issue when an app is down. |
-| **Measured quality** | Assistant v1.6.0: answer accuracy 100% (162/162), held-out 67% → 85%. Agent v1.1.0: hard gates 100%, wrong-hotel case 0/6 → 6/6. Health check: 12 tests (asleep vs down). |
+| **Measured quality** | Assistant v1.6.0: answer accuracy 100% (162/162), held-out answers 67% → 85%. Agent v1.1.0: hard gates 100%, wrong-inbox emails answered for the right hotel 0/6 → 6/6. Health check: 12 tests (asleep vs down). |
 | **Cost (measured)** | $0.18 per 1,000 questions (assistant), $1.24 per 1,000 emails (agent); the health check makes no API call. |
 
 ## The problem
@@ -70,10 +70,10 @@ each fix; the numbers are live re-runs (Claude Haiku 5.5, 3 runs, 2026-10-15).
 
 | Gap | Before | After | Report |
 |---|---|---|---|
-| Assistant: Spanish questions blocked before the model | held-out answer accuracy 67% (26/39), answer language 33% | **85%** (33/39), **100%** | [P1 v1.6.0](https://github.com/vamsialladev/eval-harness/blob/main/reports/p1-v1.6.0-2026-10-15.md) |
+| Assistant: the 13 held-out questions from stage 3, where the Spanish ones were blocked before the model | held-out answer accuracy 67% (26/39; the 3 Spanish cases 3/9), answer language 33% | **85%** (33/39; Spanish 9/9), **100%** | [P1 v1.6.0](https://github.com/vamsialladev/eval-harness/blob/main/reports/p1-v1.6.0-2026-10-15.md) |
 | Assistant: emergencies in other words or Spanish missed | escalation rules on held-out 85% | **100%**, 0 false alarms on every non-safety eval question | same |
 | Assistant: 8 new held-out cases (Spanish, emergencies) | 62% (15/24) | **100%** (24/24) | same |
-| Agent: wrong-hotel email (E12, b10) | right hotel 0/6, tool use 67% | **6/6**, **100%** | [P2 v1.1.0](https://github.com/vamsialladev/eval-harness/blob/main/reports/p2-v1.1.0-2026-10-15.md) |
+| Agent: wrong-inbox email (E12, b10) | right hotel 0/6, tool use 67% | **6/6**, **100%** | [P2 v1.1.0](https://github.com/vamsialladev/eval-harness/blob/main/reports/p2-v1.1.0-2026-10-15.md) |
 | Agent: Spanish email answered in English (X05) | language 67% (4/6, 2026-10-14) | **100%** | same |
 
 Main published numbers didn't drop: assistant answer accuracy 98% → **100%** (162/162), p95 2.93 s, $0.18 per 1,000;
