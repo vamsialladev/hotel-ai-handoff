@@ -12,7 +12,7 @@ checked by the owner, never by the builder. Status as of 2026-10-16.
 
 ## Quality
 
-- [x] The four Project 4 backlog gaps fixed, each with cases written before the fix and a before → after — [README](../README.md#what-changed-in-production)
+- [x] The four Project 4 backlog gaps fixed, each with cases written before the fix and a before → after — [README](../README.md#results-what-changed-in-production)
 - [x] Hard gates at 100% on the release runs — [assistant report](https://github.com/vamsialladev/eval-harness/blob/main/reports/p1-v1.6.0-2026-10-15.md), [agent report](https://github.com/vamsialladev/eval-harness/blob/main/reports/p2-v1.1.0-2026-10-15.md)
 - [x] Every new check shown able to fail (budgets, redaction, false alarms, health check) — [SLOS.md](SLOS.md#error-budget-policy)
 
