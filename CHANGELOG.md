@@ -12,6 +12,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Versions follow
 
 ### Added
 
+- `scripts/demo_check.py`: asks each of the five live demos one question in a browser and tells a model's answer from
+  a fallback, which the daily health check can't. $0.50 cap, held before a question is sent; a dry run opens the pages
+  and sends nothing. Started by hand only. Not run yet.
 - gitleaks (CI and pre-commit), pip-audit in CI, `.env.example`, a Dockerfile for the health check, OWASP LLM Top 10
   mapping in SECURITY.md.
 
