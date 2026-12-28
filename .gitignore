@@ -16,3 +16,8 @@ resume-archive/
 
 # Demo video and its raw recording (published on the portfolio site, not in this repo)
 docs/video/
+
+# Live-demo check: a dry run (scripts/demo_check.py), and the full page texts (one is a brief about a real company)
+reports/demo-check/dry/
+reports/demo-check/real/results.json
+reports/demo-check/real/sent.jsonl
