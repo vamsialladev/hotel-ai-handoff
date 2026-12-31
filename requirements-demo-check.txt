@@ -1,2 +1,2 @@
 # Only for scripts/demo_check.py, which asks the live demos one question each in a browser.
-playwright~=1.64.1
+playwright~=1.66.1
